@@ -1,4 +1,4 @@
-# Project Name
+# Game Management
 
 A Laravel project using [Herd](https://herd.dev/) as the development environment, featuring [Livewire](https://laravel-livewire.com/) for reactive components, [Flux](https://github.com/laravel-flux/flux) for modern frontend workflows, and SQLite as the default database.
 
